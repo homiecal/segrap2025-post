@@ -20,7 +20,9 @@ This branch includes the evaluator for area-weighted NSD at 2 mm.
 
 ## 2. Download and prepare the data
 
-Download the data [LNCTVSeg-DataSet.zip](https://figshare.com/articles/dataset/LNCTVSeg-DataSet_zip/26793622?file=48684664) from and see [Task02: LN CTV Segmentation on SegRap2025 Challenge Wesbite](https://hilab-git.github.io/SegRap2025_Challenge/dataset.html) for more details, and the **passwords for the zip files**. Set `DATA` to a storage directory containing the extracted `LNCTVSeg-DataSet/` folder.
+Download the data [LNCTVSeg-DataSet.zip](https://figshare.com/articles/dataset/LNCTVSeg-DataSet_zip/26793622?file=48684664) and see [Task02: LN CTV Segmentation on SegRap2025 Challenge Wesbite](https://hilab-git.github.io/SegRap2025_Challenge/dataset.html) for more details, and the **passwords for the zip files**. 
+
+Set `DATA` to a storage directory containing the extracted `LNCTVSeg-DataSet/` folder.
 
 ```bash
 export DATA=/path/to/segrap-data
