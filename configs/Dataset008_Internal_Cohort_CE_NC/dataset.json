@@ -1,0 +1,16 @@
+{
+  "channel_names": {
+    "0": "CT"
+  },
+  "labels": {
+    "background": 0,
+    "R_II+III+Va": 1,
+    "L_II+III+Va": 2,
+    "R_IV+Vb+Vc": 3,
+    "L_IV+Vb+Vc": 4,
+    "R_Ib": 5,
+    "L_Ib": 6
+  },
+  "numTraining": 236,
+  "file_ending": ".nii.gz"
+}

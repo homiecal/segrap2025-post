@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+runs/
+
+nnUNet
+*.restech.unsw.edu.au.OU
+.vscode
+
+segrap-train*.o*
+segrap-train*.e*
+
+predictions/*
+
+# Temporary run files
+*.o98*
+
+slurm*.out
