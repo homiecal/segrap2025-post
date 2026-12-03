@@ -6,6 +6,8 @@ I used nnU-Net to compare a ResEnc-M baseline with modality experts, OAR pretrai
 
 All setup assumes linux machine with an NVIDIA GPU and [uv](https://docs.astral.sh/uv/getting-started/installation/). Setup includes cloning the repo, cloning my forked nnU-Net repo (which includes HD95 and NSD in the nnUNet evaluate functions).
 
+I ran all of my experiments on a HPC cluster with Slurm.
+
 ```bash
 git clone https://github.com/homiecal/segrap2025-post.git
 cd segrap2025-post
